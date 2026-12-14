@@ -1,0 +1,12 @@
+{
+  "appId": "app.nexo.sensorial",
+  "appName": "NEXO Sensorial",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#F6F7F5"
+  }
+}

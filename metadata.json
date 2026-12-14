@@ -1,0 +1,8 @@
+{
+  "name": "NEXO Sensorial",
+  "description": "Aplicación PWA de regulación sensorial, perfiles adaptables, respiración guiada, mapas sensoriales y comunicación rápida.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
